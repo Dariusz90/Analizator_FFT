@@ -134,7 +134,7 @@ button:disabled {
 
 .time-range-actions {
     display: grid;
-    grid-template-columns: max-content minmax(140px, 1fr) minmax(140px, 1fr) max-content max-content;
+    grid-template-columns: max-content minmax(140px, 1fr) minmax(140px, 1fr) max-content max-content max-content;
     align-items: end;
     gap: 10px;
     flex-basis: 100%;

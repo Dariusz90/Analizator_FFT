@@ -21,7 +21,7 @@
     <!-- Pasek nagłówka z umieszczonym numerem rewizji strony -->
     <div class="header-container">
         <h1>Analizator FFT z logów Blackboxa</h1>
-        <div class="revision-badge">v1.5</div>
+        <div class="revision-badge">v1.6</div>
     </div>
     
     <!-- GŁÓWNY PANEL KONTROLNY -->
@@ -66,6 +66,9 @@
             </div>
             <button id="applyRangeBtn" disabled style="background-color:#0284c7;">Zastosuj zakres czasu</button>
             <button id="resetRangeBtn" disabled style="background-color:#334155; color:#cbd5e1;">Pokaż cały log</button>
+            <button type="button" onclick="window.open(location.href, '_blank', 'noopener')">
+                Nowa strona Analizator FFT
+            </button>
         </div>
         <div class="info-box time-range-info" id="rangeInfo">Wczytaj log, aby poznać dostępny czas od początku logu.</div>
     </div>
